@@ -1,8 +1,26 @@
 # Overview
 
+## Disclaimer
+
+<details>
+    <summary>What is Document360</summary>
+    <p>A well structured product to create a world class knowledge base for your customers and employees. Content producers get the power whereas the Content consumers get the simplicity.</p>
+<h4>Core parts</h4>
+<p>Knowledge base portal</p>
+<p>Knowledge base site</p>
+<p>Knowledge base widget</p>
+<p>API documentation</p>
+
+    </details>
+
+The following images might hurt your eyes a bit. 
+
+## The passcode image
 Before beginning, we should see what an encrypted password might look like, this way the algorithm will make more sense:
 
 ![sample](https://github.com/frankhart2018/primistore/assets/38374913/c2800367-72e5-4d69-89e2-c4657b1507e7)
+
+## Key Parts
 
 The algorithm has three parts:
 
