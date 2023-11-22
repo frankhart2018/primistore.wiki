@@ -2,17 +2,6 @@
 
 ## Disclaimer
 
-<details>
-    <summary>What is Document360</summary>
-    <p>A well structured product to create a world class knowledge base for your customers and employees. Content producers get the power whereas the Content consumers get the simplicity.</p>
-<h4>Core parts</h4>
-<p>Knowledge base portal</p>
-<p>Knowledge base site</p>
-<p>Knowledge base widget</p>
-<p>API documentation</p>
-
-    </details>
-
 The following images might hurt your eyes a bit. 
 
 ## The passcode image
