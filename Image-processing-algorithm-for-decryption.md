@@ -19,4 +19,5 @@ The algorithm has three parts:
 - Two types of rows are completely ignored, and no statistics are collected for these:
     
     i. A row that is 100% all-white pixels (i.e. a row with only 255s) as this is probably a pixel row that is part of the images margin, and is completely white and cannot possibly contain any useful information.
+
     ii. A row that is at least 80% black pixels (i.e. a row with at least 80% pixels), these pixel rows make up the horizontal lines separating the boxes in the encrypted image. 
