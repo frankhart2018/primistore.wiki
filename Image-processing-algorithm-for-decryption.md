@@ -1,5 +1,9 @@
 # Overview
 
+Before beginning, we should see what an encrypted password might look like, this way the algorithm will make more sense:
+
+![sample](https://github.com/frankhart2018/primistore/assets/38374913/c2800367-72e5-4d69-89e2-c4657b1507e7)
+
 The algorithm has three parts:
 
 1. Convert the image to strictly B/W.
