@@ -11,6 +11,8 @@ Before beginning, we should see what an encrypted password might look like, this
 
 ## Key Parts
 
+This algorithm is used to decode images like the ones above into 1s and 0s, in a way it retrieves the data from the box with dots memory image. 
+
 The algorithm has three parts:
 
 1. Convert the image to strictly B/W.
