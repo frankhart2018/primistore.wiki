@@ -1,3 +1,14 @@
+# Design
+
+## Password Manager
+
+- This microservice is responsible for generating and manipulating password keys and character sets that are used for encoding/decoding the password. 
+- It also hosts all the logic for device administrative tasks like generating a backup, restoring state from a backup, raspberry pi device info, etc. 
+
+## Image Decryptor
+
+- This microservice is only responsible for running the image decoding and decryption algorithm.
+
 # High Level Structure
 
 - `frontend` - Contains ReactJS source for the frontend.
